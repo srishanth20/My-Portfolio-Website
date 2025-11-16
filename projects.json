@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "title": "Pentest Case Study 1",
+      "description": "A detailed analysis of a penetration test conducted on a corporate network, focusing on vulnerabilities discovered and remediation strategies.",
+      "date": "2023-01-15",
+      "tools": ["Nmap", "Burp Suite", "Metasploit"],
+      "link": "projects/pentest-case-1.html"
+    },
+    {
+      "title": "Pentest Case Study 2",
+      "description": "An exploration of a web application penetration test, highlighting the methodologies used and the security flaws identified.",
+      "date": "2023-02-20",
+      "tools": ["OWASP ZAP", "SQLMap", "Wireshark"],
+      "link": "projects/pentest-case-2.html"
+    }
+  ]
+}
